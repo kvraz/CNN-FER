@@ -72,6 +72,3 @@ The experiments use the **Facial Expression Recognition 2013 (FER-2013)** datase
 
 Kaggle source: `msambare/fer2013`
 
-## Academic Context
-
-This repository documents coursework developed for the **Neural Networks** course in the 8th semester of the **Department of Applied Informatics, University of Macedonia**.
